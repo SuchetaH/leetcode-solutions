@@ -11,7 +11,7 @@ This file tracks my progress in solving LeetCode problems as part of the Portfol
 | 2026-12-09 | Longest Common Prefix | Strings | Easy | Accepted | |
 | 2026-12-09 | Binary Search | Basic Algorithms | Easy | Accepted | |
 | 2026-12-09 | Move Zeroes | Arrays | Easy | Accepted | |
-| | Valid Parentheses | Stacks | Easy | Pending | |
+| 2026-12-09 | Valid Parentheses | Stacks | Easy | Accepted | |
 | | Reverse Linked List (Bonus) | Linked Lists | Easy | Pending | |
 
 **Note:** Update the date, status, and time taken after completing each problem.
