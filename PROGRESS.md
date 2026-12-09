@@ -5,7 +5,7 @@ This file tracks my progress in solving LeetCode problems as part of the Portfol
 | Date | Problem | Topic | Difficulty | Status | Time Taken |
 |---|---|---|---|---|---|
 | 2026-12-09 | Two Sum | Arrays | Easy | Accepted | |
-| | Reverse String | Strings | Easy | Pending | |
+| 2026-12-09 | Reverse String | Strings | Easy | Accepted | |
 | | Valid Anagram | Strings | Easy | Pending | |
 | | Best Time to Buy and Sell Stock | Arrays | Easy | Pending | |
 | | Longest Common Prefix | Strings | Easy | Pending | |
