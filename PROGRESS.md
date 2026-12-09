@@ -9,7 +9,7 @@ This file tracks my progress in solving LeetCode problems as part of the Portfol
 | 2026-12-09 | Valid Anagram | Strings | Easy | Accepted | |
 | 2026-12-09 | Best Time to Buy and Sell Stock | Arrays | Easy | Accepted | |
 | 2026-12-09 | Longest Common Prefix | Strings | Easy | Accepted | |
-| | Binary Search | Basic Algorithms | Easy | Pending | |
+| 2026-12-09 | Binary Search | Basic Algorithms | Easy | Accepted | |
 | | Move Zeroes | Arrays | Easy | Pending | |
 | | Valid Parentheses | Stacks | Easy | Pending | |
 | | Reverse Linked List (Bonus) | Linked Lists | Easy | Pending | |
